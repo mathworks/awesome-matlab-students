@@ -987,7 +987,7 @@ If you're currently enrolled as a student with over a year left before graduatio
   <img src="Images/ml-student-ambassador-logo-rgb-2color-def-large.png" width="200">
 </p>
 
-Discover inspiring stories of how students have leveraged MATLAB and Simulink to achieve success in their careers. Check out their stories [here!](https://blogs.mathworks.com/student-lounge/category/where-are-they-now/?s_tid=Blog_student-lounge_Category)
+Discover inspiring stories of how students have leveraged MATLAB and Simulink to achieve success in their careers. Check out their stories [here!](https://blogs.mathworks.com/student-lounge/category/career-readiness-alumni-stories/)
 
 ---
 ## Need a Student License of MATLAB?
